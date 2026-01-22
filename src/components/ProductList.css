@@ -1,0 +1,33 @@
+.product-list-page {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.page-header {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.subheading {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .heading-lg {
+        font-size: 2.5rem;
+    }
+}
