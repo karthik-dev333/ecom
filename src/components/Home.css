@@ -1,0 +1,58 @@
+.home-page {
+    width: 100%;
+}
+
+.hero-slider-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+/* Override ImageSlider styles for the banner */
+.hero-slider-container .slider-container {
+    max-width: 100%;
+    border-radius: 0;
+}
+
+.hero-slider-container .slider-image-wrapper {
+    padding-bottom: 40%;
+    /* Aspect ratio 2.5:1 for banner */
+    border-radius: 0;
+    background-color: #f5f5f7;
+}
+
+/* Adjust for mobile */
+@media (max-width: 768px) {
+    .hero-slider-container .slider-image-wrapper {
+        padding-bottom: 60%;
+    }
+}
+
+.hero-slider-container .slider-image {
+    object-fit: cover;
+    padding: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    max-width: 500px;
+    pointer-events: none;
+    /* Let clicks pass through to arrows if needed */
+}
+
+.hero-overlay h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.hero-overlay p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
